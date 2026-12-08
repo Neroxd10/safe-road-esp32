@@ -15,7 +15,7 @@ config SAFE_ROAD_BUZZER_FREQUENCY_HZ
     int "Passive buzzer frequency (Hz)"
     depends on !SAFE_ROAD_BUZZER_ACTIVE
     range 1000 5000
-    default 3000
+    default 4000
     help
         Set the drive frequency to the buzzer's rated resonant frequency
         for the strongest tone.
